@@ -15,7 +15,7 @@
         <label>author</label>
         <input type="text" placeholder="author" name="author" required>
         <label for="file">your book cover</label>
-        <input type="file" placeholder="your book cover" name="cover" required alt="cover should be shown">
+        <input type="file" placeholder="your book cover" name="cover" alt="cover should be shown">
         <button type="submit">save</button>
         
 
